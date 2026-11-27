@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Good Hope International School</title>
+    <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo-area">
+        <img src="assets/images/school-logo.png" alt="School Logo">
+        <div>
+            <h2>GOOD HOPE</h2>
+            <p>INTERNATIONAL SCHOOL</p>
+        </div>
+    </div>
+
+    <button class="menu-toggle" id="menuToggle"
+        aria-label="Open navigation" aria-expanded="false">☰</button>
+
+    <nav class="navbar" id="navbar">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="courses.html">Courses</a>
+        <a href="admissions.html">Admissions</a>
+        <a href="news.html">News & Events</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html" class="active">Contact</a>
+    </nav>
+</header>
+
+<section class="contact-hero">
+    <div>
+        <span>GET IN TOUCH</span>
+        <h1>Contact Us</h1>
+        <p>We welcome your enquiries and feedback.</p>
+    </div>
+</section>
+
+<section class="contact-intro">
+    <span class="section-tag">WE ARE HERE TO HELP</span>
+    <h2>Let's Talk</h2>
+    <p>
+        Have a question about our school, learning programmes or admissions?
+        Send us a message using the form below.
+    </p>
+</section>
+
+<section class="contact-section">
+
+    <div class="contact-info">
+        <h2>Contact Information</h2>
+        <p class="info-description">
+            Use the contact details provided by the school to reach us.
+        </p>
+
+        <div class="info-item">
+            <div class="info-icon">📍</div>
+            <div>
+                <h3>School Location</h3>
+                <p>School address to be added</p>
+            </div>
+        </div>
+
+        <div class="info-item">
+            <div class="info-icon">📞</div>
+            <div>
+                <h3>Phone Number</h3>
+                <p>School phone number to be added</p>
+            </div>
+        </div>
+
+        <div class="info-item">
+            <div class="info-icon">✉️</div>
+            <div>
+                <h3>Email Address</h3>
+                <p>School email address to be added</p>
+            </div>
+        </div>
+
+        <div class="info-item">
+            <div class="info-icon">🕒</div>
+            <div>
+                <h3>Office Hours</h3>
+                <p>Official office hours to be added</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="contact-form-area">
+        <h2>Send Us a Message</h2>
+        <p>Complete the form below with your enquiry.</p>
+
+        <form id="contactForm">
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name"
+                    placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email"
+                    placeholder="Enter your email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject"
+                    placeholder="What is your enquiry about?" required>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Your Message</label>
+                <textarea id="message" name="message" rows="6"
+                    placeholder="Write your message here..." required></textarea>
+            </div>
+
+            <button type="submit">Send Message</button>
+            <p id="formStatus" class="form-status" aria-live="polite"></p>
+        </form>
+    </div>
+
+</section>
+
+<section class="contact-banner">
+    <h2>GOOD HOPE INTERNATIONAL SCHOOL</h2>
+    <p>Learn • Grow • Achieve</p>
+</section>
+
+<footer class="footer">
+    <h2>GOOD HOPE INTERNATIONAL SCHOOL</h2>
+    <p>Learn • Grow • Achieve</p>
+    <p class="copyright">
+        &copy; <span id="year"></span> Good Hope International School.
+        All rights reserved.
+    </p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

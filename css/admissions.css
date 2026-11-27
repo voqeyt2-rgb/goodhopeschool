@@ -1,0 +1,435 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --navy: #071d49;
+    --gold: #e9ad24;
+    --white: #ffffff;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #26344b;
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* HEADER */
+.header {
+    min-height: 85px;
+    padding: 12px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    position: relative;
+    z-index: 100;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-area img {
+    width: 62px;
+    height: 62px;
+    object-fit: contain;
+}
+
+.logo-area h2 {
+    color: var(--navy);
+    font-size: 21px;
+    line-height: 1.2;
+}
+
+.logo-area p {
+    color: #b98213;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.navbar a {
+    color: var(--navy);
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    color: #c28a14;
+}
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: var(--navy);
+    color: white;
+    font-size: 25px;
+    padding: 5px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* HERO */
+.admission-hero {
+    min-height: 330px;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+    color: white;
+    background:
+        linear-gradient(rgba(4,20,53,0.85), rgba(4,20,53,0.85)),
+        url("../assets/images/campus.jpg") center/cover no-repeat;
+}
+
+.admission-hero p {
+    color: var(--gold);
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+.admission-hero h1 {
+    font-size: clamp(38px, 5vw, 55px);
+}
+
+.admission-hero span {
+    color: #f1d58f;
+}
+
+/* INTRODUCTION */
+.admission-intro {
+    max-width: 950px;
+    margin: auto;
+    padding: 75px 8%;
+    text-align: center;
+}
+
+.section-label {
+    color: #b98213;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.admission-intro h2 {
+    color: var(--navy);
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.admission-intro p:last-child {
+    color: #667080;
+}
+
+/* SECTION HEADINGS */
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    color: var(--navy);
+    font-size: 34px;
+    margin-bottom: 8px;
+}
+
+.section-heading > p:last-child {
+    color: #667080;
+}
+
+/* PROCESS */
+.process-section {
+    padding: 80px 8%;
+    background: #f4f7fc;
+}
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.process-card {
+    position: relative;
+    background: white;
+    padding: 30px 22px;
+    text-align: center;
+    border-radius: 9px;
+    border-bottom: 4px solid var(--gold);
+    box-shadow: 0 5px 18px rgba(0,0,0,0.06);
+}
+
+.process-card > span {
+    position: absolute;
+    top: 12px;
+    right: 15px;
+    color: #d4a52d;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.process-icon {
+    font-size: 40px;
+    margin: 12px 0;
+}
+
+.process-card h3 {
+    color: var(--navy);
+    margin-bottom: 12px;
+}
+
+.process-card p {
+    color: #667080;
+    font-size: 14px;
+}
+
+/* REQUIREMENTS */
+.requirements-section {
+    padding: 85px 8%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    align-items: center;
+}
+
+.requirements-image img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.requirements-content h2 {
+    color: var(--navy);
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.requirements-content > p {
+    color: #667080;
+    margin-bottom: 18px;
+}
+
+.requirements-content h3 {
+    color: var(--navy);
+    margin-bottom: 12px;
+}
+
+.requirements-content ul {
+    padding-left: 22px;
+    color: #555f70;
+}
+
+.requirements-content li {
+    margin-bottom: 10px;
+}
+
+.requirements-content .note {
+    background: #fff6df;
+    border-left: 4px solid var(--gold);
+    padding: 12px;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+/* ENQUIRY BANNER */
+.enquiry-banner {
+    text-align: center;
+    background: var(--navy);
+    color: white;
+    padding: 65px 8%;
+}
+
+.enquiry-banner > p:first-child {
+    color: var(--gold);
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.enquiry-banner h2 {
+    font-size: 32px;
+    margin: 12px 0;
+}
+
+.enquiry-banner a {
+    display: inline-block;
+    margin-top: 22px;
+    background: var(--gold);
+    color: var(--navy);
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.enquiry-banner a:hover {
+    background: white;
+}
+
+/* FOOTER */
+.footer {
+    background: #04132f;
+    color: white;
+    padding: 55px 8% 0;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 40px;
+    padding-bottom: 40px;
+}
+
+.footer-about h2 {
+    font-size: 25px;
+}
+
+.footer-about > p:nth-child(2) {
+    color: var(--gold);
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.footer-motto {
+    margin-top: 15px;
+    color: #ddd;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-links h3 {
+    color: var(--gold);
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: #ddd;
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    color: var(--gold);
+}
+
+.footer-bottom {
+    border-top: 1px solid #33415b;
+    padding: 20px 0;
+    text-align: center;
+    color: #ccc;
+    font-size: 13px;
+}
+
+/* TABLET */
+@media (max-width: 1000px) {
+    .navbar {
+        gap: 12px;
+    }
+
+    .navbar a {
+        font-size: 12px;
+    }
+
+    .process-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    .header {
+        padding: 12px 5%;
+    }
+
+    .logo-area img {
+        width: 50px;
+        height: 50px;
+    }
+
+    .logo-area h2 {
+        font-size: 17px;
+    }
+
+    .logo-area p {
+        font-size: 9px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .navbar {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: white;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px 7%;
+        box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+    }
+
+    .navbar.show {
+        display: flex;
+    }
+
+    .navbar a {
+        font-size: 15px;
+        padding: 8px 0;
+    }
+
+    .admission-hero {
+        min-height: 260px;
+    }
+
+    .admission-intro h2,
+    .section-heading h2,
+    .requirements-content h2 {
+        font-size: 27px;
+    }
+
+    .process-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .requirements-section {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .requirements-image img {
+        height: 280px;
+    }
+
+    .enquiry-banner h2 {
+        font-size: 26px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+}
